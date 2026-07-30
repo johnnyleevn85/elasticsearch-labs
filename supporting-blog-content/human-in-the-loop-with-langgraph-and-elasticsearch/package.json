@@ -14,7 +14,7 @@
     "@langchain/langgraph": "^0.4.9",
     "@langchain/openai": "^0.6.16",
     "dotenv": "^16.6.1",
-    "express": "^4.19.2"
+    "express": "^4.22.2"
   },
   "devDependencies": {
     "tsx": "^4.20.6"
